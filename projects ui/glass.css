@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: auto;
+  background-color: rgba(red, green, blue, 0.3);
+  width: 200px;
+  background-image: url(../imgs/d2.jfif);
+  mask-repeat: no-repeat;
+  background-size: cover;
+}
+.container,
+h1 {
+  margin: 0 auto;
+  padding: 0 40px;
+  max-width: 1400px;
+  flex-direction: column;
+}
+.glass {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  width: 60vw;
+  margin: 0 auto;
+  padding: 0, 20px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+}
